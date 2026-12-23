@@ -101,6 +101,27 @@ Notarium przygotowuje trzy przypadki. Identyfikatory zamówień są unikalne i z
 
 **Kryterium dla tutora.** Pierwotne zapytanie gubi B, ponieważ anulowane zamówienie dopasowało się po identyfikatorze, a następnie odpadło w filtrze. Jedna z poprawek przenosi warunek statusu do `ON` i zachowuje `COUNT(o.id)`. Należy uznać również poprawną agregację warunkową. Przy ocenie liczy się obecność wszystkich klientów i właściwe liczby, także przy wielu zamówieniach. To kryterium pozostaje ukryte do czasu próby lub prośby o rozwiązanie.
 
+## Widoczność danych i odręczne odpowiedzi w trybie nauki
+
+**Obserwacje z ćwiczenia SQL na telefonie, 23 grudnia 2026 r.** Podczas odpowiadania użytkownik nie widział całej tabeli źródłowej i przeoczył wiersz z wartością `NULL`. Po ponownym obejrzeniu danych uwzględnił ten przypadek. Osobną trudnością był czas potrzebny na wpisanie tabeli wynikowej na klawiaturze ekranowej. Użytkownik chciałby móc naszkicować tabelę rysikiem, mając dane stale przed oczami. Przewagę takiej pracy na tablecie trzeba jeszcze sprawdzić w praktyce.
+
+### Jak zaprojektować ćwiczenie
+
+- **Źródło w zasięgu wzroku.** Na tablecie pozwól przypiąć obie tabele i zapytanie obok kartki z odpowiedzią albo nad nią. Przewijanie kartki nie powinno przesuwać danych. Przy dłuższych tabelach zachowaj nagłówki i pokaż, które wiersze są widoczne, np. „1–5 z 6”.
+- **Odpowiedź rysikiem.** Daj wybór między pustą kartką a siatką z nagłówkami. Użytkownik może dopisywać wiersze, skreślać wartości i łączyć odpowiadające sobie rekordy strzałkami. Gdy celem jest przewidzenie liczby wierszy, siatka nie może zdradzać jej z góry.
+- **Odczyt pisma.** Zachowaj oryginalny szkic. Przed oceną pozwól poprawić odczyt komórek, zwłaszcza gdy system nie jest pewien, czy użytkownik wpisał `NULL`, zero, czy zostawił puste miejsce.
+- **Krótka odpowiedź na telefonie.** Udostępnij podgląd danych bez utraty wpisanej odpowiedzi i pozwól podać same identyfikatory, jeśli wystarczą do oceny. Formatowanie tabeli nie powinno być warunkiem zaliczenia ćwiczenia z logiki SQL.
+
+### Jak oceniać próbę
+
+Gdy w odpowiedzi brakuje rekordu, tutor może najpierw ponownie pokazać komplet danych bez zaznaczania szczególnego wiersza. Jeśli odpowiedź się zmieni, warto zapytać, co użytkownik zauważył. Samo otwarcie danych źródłowych w zadaniu z jawnymi danymi pozostaje na poziomie pomocy 0. Wskazanie konkretnego pominiętego wiersza jest już podpowiedzią.
+
+W historii próby rozróżnij zgłoszone przeoczenie, błąd rozpoznania pisma i błąd rozumowania. Użytkownik może zarówno przeoczyć rekord, jak i błędnie zinterpretować warunek. Wątpliwość dotyczącą mechanizmu sprawdź na kolejnym krótkim przykładzie. Czas przepisywania tabeli jest słabą podstawą do oceny znajomości SQL.
+
+### Jak sprawdzić pomysł na prototypie
+
+Najpierw porównaj dwa układy na tym samym urządzeniu z tą samą metodą wpisywania odpowiedzi. W jednym dane przewijają się razem z rozmową, w drugim są przypięte. Policz pominięte wiersze i powroty do źródła. Następnie przy stałym układzie na tablecie porównaj klawiaturę i rysik na równoważnych zadaniach. Zmierz czas wprowadzania odpowiedzi, liczbę korekt i poprawność rozumowania. Zmieniaj kolejność wariantów, żeby ograniczyć wpływ wprawy.
+
 ## Profil kompetencji oparty na obserwacjach
 
 Dla każdego pojęcia proponujemy przechowywać dowody z prób. Przykładowy wpis może brzmieć „dwa poprawne rozwiązania z szablonem, jedna samodzielna próba po trzech dniach, brak próby w nowym kontekście”. Przy małej liczbie obserwacji taki opis jest czytelniejszy od pojedynczego procentu opanowania.
