@@ -16,6 +16,32 @@ W trakcie próbnej sesji nauki programowania ujawniły się trzy sytuacje.
 
 Jedna sesja nie pozwala ustalić, czy ktoś zapomniał szczegół, nigdy go dokładnie nie poznał, przeoczył część pytania lub świadomie pominął niepewną opcję. Brakuje też porównywalnego pomiaru sprzed rozpoczęcia pracy z AI. Wpływ AI na trwałość wiedzy pozostaje otwartą hipotezą.
 
+## Co wynika z teorii uczenia się
+
+W projekcie rozdzielamy trzy pytania. **Co użytkownik wie? Co potrafi zrobić? W jakich warunkach potrafi to powtórzyć?** Poniższe pojęcia pochodzą z różnych obszarów badań nad uczeniem się. Zestaw sześciu umiejętności w dalszej części jest propozycją projektową Notarium, a jego trafność wymaga sprawdzenia.
+
+### Wiedza deklaratywna i proceduralna
+
+Wiedza deklaratywna obejmuje fakty, pojęcia i zależności, które można przywołać i opisać. Wiedza proceduralna ujawnia się w sprawnym wykonaniu czynności. W modelu nabywania umiejętności Andersona praktyka może prowadzić do przekształcenia świadomie stosowanych reguł w procedury.
+
+Ktoś może biegle poprawiać istniejące zapytania i mieć trudność z wyjaśnieniem, dlaczego poprawka działa. Możliwa jest też sytuacja odwrotna. Użytkownik bezbłędnie definiuje funkcję okna, lecz nie potrafi za jej pomocą wybrać ostatniego zdarzenia w każdej grupie. Dlatego tutor powinien czasem poprosić o **wykonanie i wyjaśnienie tego samego zadania** i zachować oba wyniki. Czytelny rysunek, tabela pośrednia albo trafne przewidywanie mogą również pokazać rozumienie mechanizmu.
+
+### Rozpoznawanie, przypominanie i samodzielna próba
+
+*Recognition* polega na rozpoznaniu czegoś wśród przedstawionych bodźców. Przy *recall* trzeba wydobyć odpowiedź z pamięci. Przypominanie może być swobodne lub wspomagane wskazówką. Pytanie z wariantami może dodatkowo wymagać wnioskowania, a błąd składniowy sam w sobie nie rozstrzyga o rozumieniu.
+
+W praktyce *retrieval practice* (active recall) polega na ćwiczeniu wydobywania wiedzy z pamięci. Dlatego tutor najpierw ukrywa wzorzec, a użytkownik szkicuje rozwiązanie na pustej stronie. Dopiero potem może odsłonić przykład i zaznaczyć różnice. Gdy najpierw pokazujemy wzorzec w ramach lekcji, sprawdzian samodzielności wymaga później innego zadania.
+
+### Kontekst, transfer i trwałość
+
+Szablon, poprzedni notebook, autouzupełnianie, komunikat błędu i wynik uruchomienia dostarczają różnych wskazówek. Warto odnotować, które z nich były dostępne. W jednym ćwiczeniu można zmienić samą dostępność szablonu, w kolejnym zmienić dziedzinę przy zachowaniu tego samego mechanizmu. Zmiana obu naraz utrudnia interpretację błędu.
+
+*Transfer* oznacza wykorzystanie wcześniejszej wiedzy w nowej sytuacji. Najpierw zmień nazwy i dane, później konstrukcję problemu, a na końcu poproś o samodzielny wybór metody bez jej nazwy w poleceniu. *Spaced practice* oznacza rozłożenie prób w czasie. Łącząc oba podejścia, można odróżnić pamiętanie konkretnego przykładu od ponownego zastosowania reguły.
+
+### Delegowanie wysiłku poznawczego (cognitive offloading)
+
+Zewnętrzne narzędzie może przejąć przechowywanie informacji, wyszukiwanie składni, sformułowanie hipotezy, wybór metody, napisanie rozwiązania lub jego weryfikację. Dla nauki ważne jest, **który krok użytkownik chciał ćwiczyć**. Jeśli celem jest debugowanie, AI może przygotować dane testowe, a wskazanie przyczyny pozostawić użytkownikowi. Jeśli celem jest odtwarzanie składni, gotowy fragment kodu ujawnia właśnie to, co miało być sprawdzone.
+
 ## Jak odróżniać przyczyny trudności
 
 | Hipoteza | Jak ją sprawdzić | Co może zrobić Notarium |
@@ -92,6 +118,52 @@ Dla każdego pojęcia proponujemy przechowywać dowody z prób. Przykładowy wpi
 
 W pytaniach wielokrotnego wyboru zachowujmy wynik za komplet oraz osobno trafienia, błędne zaznaczenia i pominięcia. Przykładowo przy kluczu ACD odpowiedź AC i odpowiedź ABCD mogą dać zero punktów. W pierwszym przypadku warto zapytać o pominiętą D, w drugim o uzasadnienie B. Użytkownik powinien móc zaznaczyć „nie wiem”. Brak odpowiedzi na całe zadanie oznacza brak pomiaru.
 
+## Jak projektować zadania dla sześciu umiejętności
+
+Poniższa macierz pokazuje, jak z jednej notatki o funkcjach okna utworzyć różne próby. To niezależne cele edukacyjne. Użytkownik może dobrze debugować kod, choć bez autouzupełniania zapomina składnię.
+
+| Umiejętność | Przykładowe zadanie | Jak zareagować na trudność |
+|---|---|---|
+| Rozpoznawanie (recognition) | Wybierz, które z trzech zapytań zwracają po jednym rekordzie na urządzenie. | Poproś o odrzucenie każdego błędnego wariantu na konkretnym przykładzie. |
+| Odtwarzanie (recall) | Napisz z pamięci wyrażenie z funkcją ROW_NUMBER dla daty i identyfikatora. | Odsłoń pojedynczą wskazówkę. Wróć do pustej kartki w kolejnej próbie. |
+| Rozumienie (understanding) | Przewidź numerację wierszy po usunięciu PARTITION BY. Wyjaśnij różnicę. | Pozwól ręcznie ponumerować kilka wierszy i sprawdzić hipotezę. |
+| Zastosowanie (application) | Znajdź najnowszy pomiar każdego urządzenia według podanej reguły rozstrzygania remisów. | Rozdziel wybór grupy, kolejność i filtrowanie wyniku. |
+| Transfer (transfer) | Z historii zmian cen odtwórz cenę każdego produktu obowiązującą w wybranym dniu. | Zapytaj, które elementy obu zadań pełnią tę samą rolę. Wróć do wyboru metody bez podpowiedzi. |
+| Debugowanie (debugging) | Raport czasem zwraca inny rekord przy tej samej dacie. Przygotuj dane odtwarzające błąd i zaproponuj poprawkę. | Poproś o najmniejszy kontrprzykład, przewidywanie wyniku i test po poprawce. |
+
+**Samodzielność i trwałość** opisują warunki wykonania każdej z sześciu umiejętności. Dla każdej próby warto też zebrać deklarowaną pewność odpowiedzi przed informacją zwrotną. Pewny błąd uzasadnia sprawdzenie błędnej reguły przez kontrprzykład. Trafienie z niską pewnością wymaga ponownej próby. Obie interpretacje są hipotezami, które kolejna próba może skorygować.
+
+## Przebieg sesji i rola AI
+
+1. **Wybór celu.** Użytkownik zaznacza fragment notatki, kod lub szkic i wybiera umiejętność. Może też przyjąć propozycję wynikającą z wcześniejszej próby.
+2. **Przewidywanie.** Przed uruchomieniem kodu użytkownik zapisuje hipotezę i oczekiwany wynik. Notarium zachowuje tę wersję do porównania.
+3. **Eksperyment.** Użytkownik wykonuje próbę i zestawia wynik z przewidywaniem. AI pyta o pierwszą istotną różnicę. W razie potrzeby przygotowuje kontrprzykład.
+4. **Uogólnienie.** Użytkownik formułuje regułę własnymi słowami lub rysunkiem. Tutor sprawdza jej granice i pomaga doprecyzować warunki działania.
+5. **Powrót bez wzorca.** Nowe zadanie sprawdza, czy użytkownik potrafi odtworzyć lub przenieść regułę. Oryginał można odsłonić na żądanie.
+6. **Kolejny termin.** Po kilku godzinach można zaproponować krótkie przypomnienie, po dniu odtworzenie, po trzech dniach zmieniony przypadek, po tygodniu zadanie przekrojowe. Termin i forma zależą od celu użytkownika, wcześniejszych wyników i dostępnego czasu.
+
+### Role tutora w interfejsie
+
+| Rola | Co robi AI |
+|---|---|
+| Teacher | Wyjaśnia nowy mechanizm na przykładzie i wskazuje warunki stosowania. |
+| Exercise | Generuje zadanie zgodne z wybranym celem, z osobnym kryterium oceny. |
+| Socratic | Pyta o hipotezę i przewidywanie, pozwala samodzielnie odkryć regułę. |
+| Hint | Odsłania jeden wybrany poziom pomocy. |
+| Examiner | Zbiera odpowiedzi bez podpowiedzi. Odsłania omówienie po oddaniu próby. |
+| Reviewer | Zestawia tok rozumowania z wynikiem i pomaga zaplanować następną próbę. |
+
+Role można udostępnić jako działania w tej samej notatce. Przejście z egzaminu do pomocy wymaga świadomego wyboru i zachowuje dotychczasową próbę. AI nie powinno oznaczać przeczytania wyjaśnienia jako zaliczonej powtórki.
+
+### Co zachować po próbie
+
+- Pojęcie, ćwiczoną umiejętność, identyfikator wariantu oraz związek z notatką lub zadaniem źródłowym.
+- Datę, czas od poprzedniego kontaktu, dostępne narzędzia i faktycznie wykorzystaną pomoc. Brak danych o pomocy ma osobny status.
+- Wynik pierwszej próby, pewność, wynik po pomocy, typ błędu i regułę do sprawdzenia. Użytkownik może skorygować klasyfikację błędu.
+- Proponowany termin, rodzaj następnego zadania i krótkie uzasadnienie, np. „Ostatnio rozwiązałeś zadanie z szablonem. Teraz sprawdźmy, co odtworzysz z pamięci”.
+
+**Przykład postępu.** Pierwszego dnia użytkownik potrzebuje fragmentu rozwiązania. Po trzech dniach wystarcza pytanie naprowadzające. Po tygodniu sam wykrywa problem w innym raporcie. Wszystkie trzy zadania mogły zakończyć się poprawnym wynikiem. Dopiero historia podpowiedzi i wariantów pokazuje, co się zmieniło.
+
 ## Pierwszy eksperyment dla Notarium
 
 **Pytanie.** Czy po tygodniu użytkownik częściej rozwiązuje samodzielnie nowy wariant zadania, jeśli wcześniej korzystał ze stopniowanych wskazówek?
@@ -118,3 +190,8 @@ W pytaniach wielokrotnego wyboru zachowujmy wynik za komplet oraz osobno trafien
 - [Karpicke i Roediger, *The Critical Importance of Retrieval for Learning*, Science, 2008](https://doi.org/10.1126/science.1152408). Badanie odtwarzania z pamięci uzasadnia sprawdzanie wiedzy po przerwie. Dobór odstępów dla nauki programowania wymaga osobnego sprawdzenia.
 - [Shen i Tamkin, *How AI Impacts Skill Formation*, 2026](https://arxiv.org/abs/2601.20245). Eksperyment dotyczący nauki nowej biblioteki Pythona uzasadnia osobny pomiar rozumienia kodu i debugowania. Zaobserwowane style korzystania z AI nie przesądzają o efektach każdego stylu w dłuższym okresie.
 - [Bastani i współautorzy, *Generative AI without guardrails can harm learning*, PNAS, 2025](https://doi.org/10.1073/pnas.2422633122). Eksperyment z matematyki szkolnej motywuje porównanie sposobów udzielania pomocy. Przeniesienie wyniku na dorosłych programistów pozostaje hipotezą.
+- [APA Dictionary of Psychology, *Recognition memory*](https://dictionary.apa.org/recognition-memory). Rozróżnienie między rozpoznawaniem a przypominaniem.
+- [Anderson, *Acquisition of Cognitive Skill*, Psychological Review, 1982](https://doi.org/10.1037/0033-295X.89.4.369). Model wiedzy deklaratywnej i proceduralnej oraz roli praktyki.
+- [Cepeda i współautorzy, *Distributed Practice in Verbal Recall Tasks*, Psychological Bulletin, 2006](https://pubmed.ncbi.nlm.nih.gov/16719566/). Przegląd badań nad rozłożeniem praktyki w czasie. Dotyczy zadań pamięciowych z materiałem słownym.
+- [Butler, *Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying*, 2010](https://pubmed.ncbi.nlm.nih.gov/20804289/). Uzasadnienie sprawdzania wiedzy na nowych pytaniach.
+- [Risko i Gilbert, *Cognitive Offloading*, Trends in Cognitive Sciences, 2016](https://doi.org/10.1016/j.tics.2016.07.002). Szersze ujęcie delegowania wysiłku poznawczego na zewnętrzne narzędzia.
