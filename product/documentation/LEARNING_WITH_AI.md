@@ -135,6 +135,26 @@ W historii próby rozróżnij zgłoszone przeoczenie, błąd rozpoznania pisma i
 
 Najpierw porównaj dwa układy na tym samym urządzeniu z tą samą metodą wpisywania odpowiedzi. W jednym dane przewijają się razem z rozmową, w drugim są przypięte. Policz pominięte wiersze i powroty do źródła. Następnie przy stałym układzie na tablecie porównaj klawiaturę i rysik na równoważnych zadaniach. Zmierz czas wprowadzania odpowiedzi, liczbę korekt i poprawność rozumowania. Zmieniaj kolejność wariantów, żeby ograniczyć wpływ wprawy.
 
+### Pytania interaktywne podczas krótkiej sesji na telefonie
+
+**Obserwacja.** W podróży użytkownik ukończył analizę kodu, ale odłożył serię czterech pytań do tabeli. Czytanie, przewijanie i wpisywanie kilku uzasadnień zajmowało zbyt dużo czasu. Taki przypadek oznaczamy jako „odłożone”. Poziom wiedzy pozostaje do sprawdzenia.
+
+**Propozycja dla kontenera pytania.** Użytkownik może przełączyć zestaw na krótkie karty obsługiwane jedną ręką. Nad pytaniem pozostaje przypięta tabela lub fragment kodu. W razie potrzeby można je powiększyć bez utraty odpowiedzi. Każda karta pokazuje jedno pytanie, postęp (np. 2 z 4) i przyciski odpowiedzi w zasięgu kciuka.
+
+| Rodzaj pytania | Interakcja |
+|---|---|
+| Jedna odpowiedź | Dotknięcie opcji i możliwość zmiany przed zatwierdzeniem |
+| Wiele odpowiedzi | Niezależne przełączniki i „Zatwierdź” bez sugerowania liczby trafień |
+| Porównanie modeli | Wskazanie kolumny lub wiersza w tabeli bez przepisywania wartości |
+| Wynik kodu | Krótkie pole liczbowe albo wybór wyniku, zależnie od sprawdzanej umiejętności |
+| Uzasadnienie | Zachowanie wstępnej decyzji i możliwość dokończenia wyjaśnienia po powrocie do klawiatury lub rysika |
+
+**Przykład.** Jedna tabela zawiera wyniki dwóch modeli dla treningu, walidacji i późniejszego okresu oraz wskaźnik stabilności. Kolejne karty proszą o wskazanie okresu najlepiej odzwierciedlającego przyszłe zastosowanie, ocenę przeuczenia, interpretację stabilności i decyzję o wdrożeniu. Jeśli wcześniejsze wyjaśnienie zdradzałoby wynik następnej karty, tutor omawia odpowiedzi po zakończeniu zestawu.
+
+**Ciągłość i ocena.** „Nie wiem”, „Wrócę później” i błędna odpowiedź to osobne stany. Zachowujemy wersję zadania, miejsce w zestawie, wybory i oczekujące uzasadnienia. Po przerwie wracamy do pierwszej niedokończonej karty. Zastąpienie odpowiedzi otwartej wyborem zmienia to, co mierzymy. Rozpoznanie właściwej opcji zapisujemy oddzielnie od samodzielnego odtworzenia reguły. Jeśli potrzebne jest wyjaśnienie, wybór nie zamyka tej części ćwiczenia.
+
+**Próba prototypu.** Przerwać sesję po dwóch kartach, wznowić ją i sprawdzić, czy tabela, odpowiedzi i kolejność zostały zachowane. Porównać liczbę ukończonych zadań, czas wpisywania i liczbę powrotów do danych z wariantem tekstowym. Sprawdzić później samodzielne uzasadnienie na nowym przykładzie.
+
 ## Profil kompetencji oparty na obserwacjach
 
 Dla każdego pojęcia proponujemy przechowywać dowody z prób. Przykładowy wpis może brzmieć „dwa poprawne rozwiązania z szablonem, jedna samodzielna próba po trzech dniach, brak próby w nowym kontekście”. Przy małej liczbie obserwacji taki opis jest czytelniejszy od pojedynczego procentu opanowania.
