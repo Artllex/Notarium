@@ -1,0 +1,35 @@
+Użytkownik Notarium uruchamia aplikację. 
+
+Domyślnie widzi przed sobą białą kartę. Która jest domyślnie kontenerem. 
+W prawej na górze ma przycisk wyboru trybu. 
+Moze zacząć pisać od razu od ręki rysikiem. 
+Gestami może zmieniać strony. 
+
+Program w tle automatycznie rozpoznaje treść napisu. Można treść podejrzeć w trybie widoku treści. Tryb widoku można wybrać albo dla całej strony. Albo dla kontenera. 
+
+
+Jeżeli treść została ręcznie zapisana na środku "kartki", to wówczas po wejściu w tryb widoku treści odpowiadająca treść na być na tej samej wysokości (a nie na początku strony). 
+
+
+I teraz mam dylemat. 
+Czy skoro treść jest na środku strony, to chcemy by program podzielił kartę na dwa kontenery, jeden zaczynający się od środka gdzie jest tekst, a drugi powyżej, gdzie jest puste miejsce? 
+A może chcemy by na stronie dalej był jeden kontener ale "enterami" treść została przesunięta w dół na właściwe miejsce. 
+A może jeszcze inaczej. 
+
+
+Wyobraźmy sobie, że użytkownik następnie pisze odręcznie na szczycie strony. Czy wówczas ten drugi tekst ma być więc w tym samym kontenerze jak ten na środku? 
+A może w osobnym. 
+
+Ale wówczas pytanie, czy jeżeli użytkownik będzie pisał kolejne linijki, to czy każda nie dostałaby własnego kontenera zaśmiecając ekran. 
+
+Użytkownik powinien mieć kontrolę, więc program nie powinien samodzielnie dzielić tekstu na kontenery. 
+
+Po przytrzymaniu tekstu powinien pojawiać się obrys zaznaczenia. I dopiero wtedy powinna pojawiać się dostępna opcja wydzielenia tekstu jako osobnego kontenera. 
+
+Po zaznaczeniu treści użytkownik powinien mieć możliwość przesunięcia tekstu. Lub nawet funkcje graficzne typu powiększenie itd. co powinno odpowiadać zmianie wielkości czcionki w trybie treści. 
+Mając dwa zaznaczone kontenery powinna istnieć opcja scalenia ich treści. 
+
+Program natomiast powinien sam rozpoznawać typ treści. Np. rysunek powinien trafiać do osobnego kontenera automatycznie. 
+
+
+W trybie treści powinno dać się kontynuować pisanie tekstu czcionki poprzez otwarty na dole panel wprowadzania tekstu od ręki pisemnie. 
