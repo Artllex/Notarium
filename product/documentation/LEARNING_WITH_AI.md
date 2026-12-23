@@ -105,6 +105,19 @@ Notarium przygotowuje trzy przypadki. Identyfikatory zamówień są unikalne i z
 
 **Obserwacje z ćwiczenia SQL na telefonie, 23 grudnia 2026 r.** Podczas odpowiadania użytkownik nie widział całej tabeli źródłowej i przeoczył wiersz z wartością `NULL`. Po ponownym obejrzeniu danych uwzględnił ten przypadek. Osobną trudnością był czas potrzebny na wpisanie tabeli wynikowej na klawiaturze ekranowej. Użytkownik chciałby móc naszkicować tabelę rysikiem, mając dane stale przed oczami. Przewagę takiej pracy na tablecie trzeba jeszcze sprawdzić w praktyce.
 
+### Panel jako wariant kontenera
+
+Proponujemy traktować niemal każdy samodzielny element treści jako kontener albo grupę kontenerów. Panel powstaje przez przypisanie kontenerowi roli w lekcji i sposobu wyświetlania. Wspólny kontrakt obejmuje identyfikator, treść, relacje z innymi elementami i [zasady interakcji kontenerów](../source/Modules/Notebook/CONTAINER_INTERACTIONS.md). Warto sprawdzić, ile z tego można uzyskać przez składanie istniejących elementów Notatnika.
+
+- **Rodzaj treści** określa, co zawiera element, np. tabelę, kod, tekst, odręczną odpowiedź lub grupę.
+- **Rola w lekcji** określa, do czego służy, np. jako źródło, pytanie, próba, baza porównawcza, wynik lub wyjaśnienie.
+- **Widok** określa, jak element jest pokazany. Przypięcie, zwinięcie, wyróżnienie zmian i niezależne przewijanie można stosować do różnych rodzajów treści. Przypięty panel pokazuje ten sam obiekt bez kopiowania danych.
+- **Powiązania** pozwalają kilku pytaniom korzystać ze wspólnych danych. Przeniesienie grupy zachowuje odwołania. Usunięcie źródła wymaga pokazania, które wyniki stracą podstawę do obliczeń.
+
+Przykładowo tabela może być źródłem w jednym ćwiczeniu i punktem odniesienia w następnym. Oba zastosowania korzystają z tego samego edytora. Nie trzeba mnożyć klas dla każdej kombinacji treści, roli i położenia. Pojedyncza komórka, przycisk lub uchwyt mogą pozostać częścią właściciela, jeśli nie wymagają własnego miejsca w dokumencie.
+
+[Przykład lekcji z LEFT JOIN](SQL_LEFT_JOIN.md) pokazuje dwie tabele, pytania, bazę oraz cztery warianty z osobno odsłanianymi wynikami i wyjaśnieniami. Ten sam układ można sprawdzić przy porównywaniu wersji kodu lub kolejnych przekształceń danych.
+
 ### Jak zaprojektować ćwiczenie
 
 - **Źródło w zasięgu wzroku.** Na tablecie pozwól przypiąć obie tabele i zapytanie obok kartki z odpowiedzią albo nad nią. Przewijanie kartki nie powinno przesuwać danych. Przy dłuższych tabelach zachowaj nagłówki i pokaż, które wiersze są widoczne, np. „1–5 z 6”.

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="466" viewBox="0 0 660 466" role="img" aria-labelledby="title description">
+<title id="title">Wariant D · 4 wiersze</title>
+<desc id="description">Wynik SQL w kolejności kolumn p.patient_id, name, hospitalization_id, h.patient_id, status. 1, Adam, 101, 1, completed. 1, Adam, 102, 1, completed. 3, Cezary, 104, 3, completed. 5, Edward, NULL, NULL, NULL.</desc>
+<rect x="0" y="0" width="660" height="466" rx="0" fill="#fff"/>
+<rect x="0" y="0" width="660" height="56" rx="0" fill="#16324A"/>
+<text x="19" y="36" font-size="22" fill="#fff" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif">D   /   WHERE</text>
+<text x="641" y="36" font-size="21" fill="#b3eee3" font-weight="700" text-anchor="end" font-family="Arial, Helvetica, sans-serif">4 wiersze w wyniku</text>
+<rect x="0" y="56" width="660" height="50" rx="0" fill="#eaf0f4"/>
+<text x="78" y="88" font-size="20" fill="#486076" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">p.id</text>
+<text x="130" y="88" font-size="20" fill="#486076" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Imię</text>
+<text x="332" y="88" font-size="20" fill="#486076" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">hosp.</text>
+<text x="416" y="88" font-size="20" fill="#486076" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">h.pid</text>
+<text x="476" y="88" font-size="20" fill="#486076" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Status</text>
+<rect x="0" y="106" width="660" height="50" rx="0" fill="#ffffff"/>
+<rect x="0" y="106" width="660" height="1" rx="0" fill="#e3eaef"/>
+<text x="23" y="139" font-size="27" fill="#00695B" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">•</text>
+<g opacity="1">
+<text x="78" y="139" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">1</text>
+<text x="130" y="139" font-size="22" fill="#16324A" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Adam</text>
+<text x="332" y="139" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">101</text>
+<text x="416" y="139" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">1</text>
+<text x="476" y="139" font-size="22" fill="#16324A" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif">completed</text>
+</g>
+<rect x="0" y="156" width="660" height="50" rx="0" fill="#f6f9fb"/>
+<rect x="0" y="156" width="660" height="1" rx="0" fill="#e3eaef"/>
+<text x="23" y="189" font-size="27" fill="#00695B" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">•</text>
+<g opacity="1">
+<text x="78" y="189" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">1</text>
+<text x="130" y="189" font-size="22" fill="#16324A" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Adam</text>
+<text x="332" y="189" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">102</text>
+<text x="416" y="189" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">1</text>
+<text x="476" y="189" font-size="22" fill="#16324A" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif">completed</text>
+</g>
+<rect x="0" y="206" width="660" height="50" rx="0" fill="#ffffff"/>
+<rect x="0" y="206" width="660" height="1" rx="0" fill="#e3eaef"/>
+<text x="23" y="239" font-size="27" fill="#995033" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">−</text>
+<g opacity="0.19">
+<text x="78" y="239" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">2</text>
+<text x="130" y="239" font-size="22" fill="#16324A" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Barbara</text>
+<text x="332" y="239" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">103</text>
+<text x="416" y="239" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">2</text>
+<text x="476" y="239" font-size="22" fill="#16324A" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif">cancelled</text>
+</g>
+<rect x="0" y="256" width="660" height="50" rx="0" fill="#f6f9fb"/>
+<rect x="0" y="256" width="660" height="1" rx="0" fill="#e3eaef"/>
+<text x="23" y="289" font-size="27" fill="#00695B" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">•</text>
+<g opacity="1">
+<text x="78" y="289" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">3</text>
+<text x="130" y="289" font-size="22" fill="#16324A" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Cezary</text>
+<text x="332" y="289" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">104</text>
+<text x="416" y="289" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">3</text>
+<text x="476" y="289" font-size="22" fill="#16324A" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif">completed</text>
+</g>
+<rect x="0" y="306" width="660" height="50" rx="0" fill="#ffffff"/>
+<rect x="0" y="306" width="660" height="1" rx="0" fill="#e3eaef"/>
+<text x="23" y="339" font-size="27" fill="#995033" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">−</text>
+<g opacity="0.19">
+<text x="78" y="339" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">3</text>
+<text x="130" y="339" font-size="22" fill="#16324A" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Cezary</text>
+<text x="332" y="339" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">105</text>
+<text x="416" y="339" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">3</text>
+<text x="476" y="339" font-size="22" fill="#16324A" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif">cancelled</text>
+</g>
+<rect x="0" y="356" width="660" height="50" rx="0" fill="#f6f9fb"/>
+<rect x="0" y="356" width="660" height="1" rx="0" fill="#e3eaef"/>
+<text x="23" y="389" font-size="27" fill="#995033" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">−</text>
+<g opacity="0.19">
+<text x="78" y="389" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">4</text>
+<text x="130" y="389" font-size="22" fill="#16324A" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Dorota</text>
+<text x="332" y="389" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">106</text>
+<text x="416" y="389" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">4</text>
+<text x="476" y="389" font-size="20" fill="#486076" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif">NULL</text>
+</g>
+<rect x="0" y="406" width="660" height="50" rx="0" fill="#ffffff"/>
+<rect x="0" y="406" width="660" height="1" rx="0" fill="#e3eaef"/>
+<text x="23" y="439" font-size="27" fill="#00695B" font-weight="700" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">•</text>
+<g opacity="1">
+<text x="78" y="439" font-size="22" fill="#16324A" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">5</text>
+<text x="130" y="439" font-size="22" fill="#16324A" font-weight="700" text-anchor="start" font-family="Arial, Helvetica, sans-serif">Edward</text>
+<text x="332" y="439" font-size="20" fill="#486076" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">NULL</text>
+<text x="416" y="439" font-size="20" fill="#486076" font-weight="400" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">NULL</text>
+<text x="476" y="439" font-size="20" fill="#486076" font-weight="400" text-anchor="start" font-family="Arial, Helvetica, sans-serif">NULL</text>
+</g>
+<rect x="0" y="456" width="660" height="10" rx="0" fill="#eaf0f4"/>
+</svg>

@@ -7,5 +7,6 @@
 - [Silnik Notatnika](../source/Modules/Notebook/ARCHITECTURE.md): format dokumentu i komunikacja.
 - [Interakcje kontenerów](../source/Modules/Notebook/CONTAINER_INTERACTIONS.md): zasady zachowania.
 - [Samodzielna nauka z AI](LEARNING_WITH_AI.md) — obserwacje, projekt stopniowanej pomocy i plan eksperymentu.
+- [Lekcja SQL w kontenerach](SQL_LEFT_JOIN.md) — cztery warunki, porównanie wierszy i wyjaśnienia.
 
 Raporty weryfikacji: C:/NOTARIUM/product/operations/tests. Opisy architektury należy aktualizować wraz ze zmianą odpowiedzialności; wyniki konkretnego testu zapisywać osobno.
