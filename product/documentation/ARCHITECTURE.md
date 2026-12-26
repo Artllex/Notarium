@@ -6,6 +6,20 @@ Stan: 2026-09-26, po refaktoryzacji i dodaniu DEV.
 
 Notarium ma trzy warstwy: powłokę programu, wspólne komponenty i niezależne moduły. Notatnik jest jednym z modułów, nie fundamentem całej aplikacji. Powłoka nie zna notatek, kontenerów ani danych konkretnego modułu.
 
+### Zasady rozwoju silnika Notarium
+
+Poniższe zasady wyznaczają kierunek dalszych prac. Nie przesądzają o przyszłej licencji ani o przekazaniu projektu fundacji.
+
+1. **Niezależność silnika od interfejsu użytkownika.** Logika dokumentu i operacje na jego treści powinny działać bez zależności od kontrolek i okien aplikacji.
+2. **Modularność architektury.** Każdy moduł ma określony zakres odpowiedzialności i jawne zależności.
+3. **Jednoznaczne API.** Dla publicznych operacji opisujemy dane wejściowe, wyniki, skutki uboczne i możliwe błędy.
+4. **Dokumentacja decyzji architektonicznych.** Zapisujemy kontekst, rozważane warianty, uzasadnienie wyboru i jego konsekwencje.
+5. **Automatyczne testy.** Sprawdzamy zachowanie silnika bez uruchamiania interfejsu oraz współpracę modułów przez ich API.
+6. **Ewidencja pochodzenia kodu.** Dla przejętych fragmentów zapisujemy źródło, autora, wersję, warunki użycia i zakres modyfikacji.
+7. **Kompatybilność licencji zależności.** Przed dodaniem lub aktualizacją zależności sprawdzamy jej licencję i obowiązki związane z planowaną dystrybucją.
+8. **Niezależność od konkretnego dostawcy AI.** Integracje umieszczamy w wymiennych adapterach. Format dokumentu pozostaje niezależny od API dostawcy.
+9. **Możliwość uruchamiania silnika poza Notarium.** Silnik powinien udostępniać operacje na dokumentach innym aplikacjom, narzędziom CLI i testom bez uruchamiania powłoki Notarium.
+
 ## 2. Organizacja projektu
 
 ```text
