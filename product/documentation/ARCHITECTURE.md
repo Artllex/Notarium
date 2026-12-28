@@ -183,7 +183,7 @@ Przeciąganie nad Empty podświetla cały pusty kontener stylem zaznaczenia, bez
 
 Panel Type uruchamia się po wyjściu przez lewą krawędź kontenera. Przez 5 sekund od ostatniego ponownego pokazania panelu można również wejść bezpośrednio w obszar Type dowolnego kontenera, w tym wrócić do poprzedniego. Wyjście z obszaru nadal chowa kartę; podtrzymanie dotyczy sposobu jej ponownego wywołania, nie stałej widoczności. Stan jest lokalny dla edytora i notatki, bez zmian w zapisywanym dokumencie.
 
-Kanoniczne repozytorium jest w C:/NOTARIUM. Historia zaczyna się od poprzednich commitów repozytorium Artllex/Notarium; przeniesienie i refaktoryzacja są kolejnym commitem, nie nową, oderwaną historią.
+Kanoniczne repozytorium jest w C:/NOTARIUM. Historia zaczyna się od poprzednich commitów repozytorium artllex/Notarium; przeniesienie i refaktoryzacja są kolejnym commitem, nie nową, oderwaną historią.
 
 - Kod i dokumentacja: logiczne commity Git, nie foldery final/verified.
 - Jedyny bieżący pakiet: product/builds/Notarium.

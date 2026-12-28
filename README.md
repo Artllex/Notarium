@@ -2,7 +2,7 @@
 
 Kanoniczne repozytorium: C:/NOTARIUM. Kod: product/source. Dokumentacja: product/documentation.
 
-Historia kodu jest w Git, zachowana od dotychczasowego repozytorium Artllex/Notarium. Nie używamy katalogów final/verified ani kopii źródeł jako systemu wersjonowania.
+Historia kodu jest w Git, zachowana od dotychczasowego repozytorium artllex/Notarium. Nie używamy katalogów final/verified ani kopii źródeł jako systemu wersjonowania.
 
 - Aktualna aplikacja: product/builds/Notarium/Notarium.exe.
 - Budowanie i testy: product/source/build.ps1.

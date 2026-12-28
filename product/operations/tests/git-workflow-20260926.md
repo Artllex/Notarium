@@ -3,7 +3,7 @@
 ## Repozytorium
 
 - Kanoniczny katalog: C:/NOTARIUM, gałąź main.
-- Origin: https://github.com/Artllex/Notarium.git. Nie wykonano push.
+- Origin: https://github.com/artllex/Notarium.git. Nie wykonano push.
 - Zachowano poprzednią historię; cee55c8 i 8ab5902 są przodkami nowego main.
 - 4b0253c: przeniesienie projektu, aktualna refaktoryzacja i DEV.
 - d73b733: jeden bieżący build, tymczasowe dane testów i zasady pracy.
